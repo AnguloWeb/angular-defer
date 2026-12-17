@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": { "outDir": "../../out-tsc/defer", "types": [] },
+  "files": [
+    "src/main.ts",
+    "src/main.sin.ts",
+    "src/main.con.ts",
+    "src/main.viewchild.ts",
+    "src/main.otro.ts",
+    "src/main.libreria.ts",
+    "src/main.widgets.ts"
+  ],
+  "include": ["src/app/**/*.ts"]
+}

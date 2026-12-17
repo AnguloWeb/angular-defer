@@ -1,0 +1,26 @@
+html, body { margin: 0; background: #0d0f13; color: #ece7db; font: 15px/1.4 system-ui, sans-serif; }
+app-root, app-dashboard { display: block; max-width: 1100px; margin: 0 auto; padding: 0 20px 40px; }
+header { display: flex; align-items: center; justify-content: space-between; padding: 18px 0; }
+header h1 { margin: 0; font-size: 22px; font-weight: 600; }
+header span { color: #9a968c; font-size: 13px; }
+button { background: #e23c52; color: #fff; border: 0; border-radius: 8px; padding: 8px 14px; font: inherit; }
+h2 { margin: 24px 0 10px; font-size: 16px; font-weight: 600; }
+.tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+.tarjeta { display: grid; gap: 4px; padding: 14px 16px; background: #15181e; border-radius: 10px; }
+.tarjeta span { color: #9a968c; font-size: 13px; }
+.tarjeta strong { font-size: 24px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.tarjeta small { color: #8fbf98; font-size: 12px; }
+table { width: 100%; border-collapse: collapse; background: #15181e; border-radius: 10px; overflow: hidden; font-size: 13px; }
+th, td { padding: 7px 12px; text-align: left; border-bottom: 1px solid #22262e; }
+th { color: #9a968c; font-weight: 500; }
+td.monto { text-align: right; font-variant-numeric: tabular-nums; }
+.grafico, .grafico-espacio { display: block; height: 320px; background: #15181e; border-radius: 10px; padding: 12px; box-sizing: border-box; }
+.grafico-espacio { display: grid; place-items: center; color: #9a968c; }
+.resumen-lateral { display: block; margin-top: 12px; }
+.resumen-lateral .grafico { height: 160px; }
+.demo { display: grid; grid-template-columns: 1fr 290px; gap: 20px; max-width: none; }
+.demo app-dashboard { padding: 0; max-width: none; margin: 0; }
+.descargas { position: sticky; top: 18px; align-self: start; margin-top: 18px; box-sizing: border-box; padding: 12px 14px; background: #1b1f26ee; border: 1px solid #2c313a; border-radius: 10px; font: 12px/1.5 ui-monospace, Menlo, monospace; }
+.descargas h3 { margin: 0 0 6px; font: 600 13px system-ui, sans-serif; }
+.descarga { display: flex; justify-content: space-between; gap: 8px; }
+.descarga.diferida { color: #e7ae83; }
